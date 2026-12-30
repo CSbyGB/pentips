@@ -26,7 +26,7 @@
 
 - With google we can look for a specific website using `site:name` and add `inurl:admin` or `inurl:dev` we can also remove subdomain with `-www`
 - [Pentest-Tools Subdomain Finder](https://pentest-tools.com/information-gathering/find-subdomains-of-domain#)
-- [Spyse](https://spyse.com/)
+- [DomainKits Subdomain Finder](https://domainkits.com/tools/subdomains)
 - [crt.sh](https://crt.sh/) we can use a wildcard to search for example `%.domain.com`
   - `curl -s https://crt.sh/\?q\=inlanefreight.com\&output\=json | jq .` output results in json
   - `curl -s https://crt.sh/\?q\=inlanefreight.com\&output\=json | jq . | grep name | cut -d":" -f2 | grep -v "CN=" | cut -d'"' -f2 | awk '{gsub(/\\n/,"\n");}1;' | sort -u` remove duplicates
